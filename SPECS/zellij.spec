@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           zellij
-Version:        0.46.1
+Version:        0.46.2
 Release:        1%{?dist}
 Summary:        A terminal workspace with batteries included
 Group:          Applications/System
@@ -35,6 +35,9 @@ rm -rf %{buildroot}
 /usr/bin/%{name}
 
 %changelog
+* Wed Dec 23 2026 Jamie Curnow <jc@jc21.com> - 0.46.2-1
+- https://github.com/zellij-org/zellij/releases/tag/v0.46.2
+
 * Tue Nov 24 2026 Jamie Curnow <jc@jc21.com> - 0.46.1-1
 - https://github.com/zellij-org/zellij/releases/tag/v0.46.1
 
